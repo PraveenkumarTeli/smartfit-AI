@@ -105,14 +105,10 @@ CREATE TABLE workouts (
 
 ## Current Limitations & Future Improvements
 
-- Smartwatch data is simulated due to hardware availability — real API 
-  integration (Google Fit/Fitbit) planned
-- Additional exercise types (push-ups, lunges) could be added using the 
-- Duplicate username registration is handled gracefully with a friendly 
-  error message displayed on the registration form
-  same angle-based detection pattern
-- Not yet deployed to a live server — currently runs locally
-
+- Smartwatch data is currently simulated due to hardware availability. Real API integration with platforms such as Google Fit or Fitbit is planned.
+- Additional exercise types and improvements to exercise detection can be implemented using the existing pose estimation and angle-based detection approach.
+- The application currently runs locally and has not yet been deployed to a live server.
+- Future improvements may include enhanced exercise classification, more detailed workout analytics, and integration with real fitness tracking devices.
 ## Author
 
 Built as a hands-on learning project to gain practical experience in computer 
